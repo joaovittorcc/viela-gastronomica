@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<meta name="robots" content="noindex, nofollow">
+<title>Viela Gastronômica - Cardápio Digital</title>
+<link rel="stylesheet" href="dist/output.css">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+<style>
+    .demo-nota { background: #3e0003; color: #ffffff; }
+</style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased md:bg-surface-container-low min-h-screen linen-texture">
+
+<div id="site-header" class="sticky top-0 z-[60]">
+<!-- Aviso de demonstração -->
+<div class="demo-nota text-xs text-center py-2 px-4 z-[60]">
+    ⚠️ CARDÁPIO DEMONSTRATIVO — Itens e preços são exemplos ilustrativos. O cardápio real será cadastrado pela Viela Gastronômica.
+</div>
+
+<!-- TopNavBar (Desktop) -->
+<nav class="hidden md:flex justify-between items-center w-full px-margin-desktop py-unit max-w-[1200px] mx-auto bg-surface/90 backdrop-blur-xl z-50 border-b border-outline-variant">
+    <div class="flex gap-gutter items-center">
+        <a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-colors" href="#antipasti">Antipasti</a>
+        <a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-colors" href="#primi-secondi">Primi &amp; Secondi</a>
+        <a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-colors" href="#dolci">Dolci</a>
+        <a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-colors" href="#drinks">Drinks</a>
+    </div>
+    <a href="#topo" class="font-display-lg-mobile text-[28px] text-secondary tracking-tight hover:opacity-80 transition-opacity">Viela Gastronômica</a>
+    <div class="flex items-center gap-gutter">
+        <span class="font-label-caps text-label-caps text-on-surface-variant">Setor Sul, Goiânia</span>
+        <span class="material-symbols-outlined text-secondary hover:text-primary transition-colors cursor-pointer" onclick="document.getElementById('search-input').focus()">search</span>
+    </div>
+</nav>
+</div>
+<script>
+(function () {
+    var header = document.getElementById('site-header');
+    function medir() {
+        document.documentElement.style.setProperty('--header-h', header.offsetHeight + 'px');
+    }
+    medir();
+    window.addEventListener('resize', medir);
+})();
+</script>
+
+<!-- Header / Hero -->
+<header id="topo" class="relative w-full h-[480px] md:h-[560px] min-h-[380px] flex items-end overflow-hidden">
+    <div class="absolute inset-0 bg-surface-variant">
+        <img class="w-full h-full object-cover" alt="Viela iluminada por luzes amarelas, mesas com clientes jantando, clima intimista de bistrô italiano" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYmoW2QAy-G2uNKlcKy2y5nnc7usNBRS2tj1dmA75x3Jqdz2TozV8uy_ivqigxe7tAPwfI7IPd_oq7jZH0NW91ZdLKLPnK46xQrmAIZrXy-6hr-H0Fr_kEaolV24NMcZDGqsXAlidysPRty0YcS14xCxVw1dH4DYzICx9_5lPl7SGWrUG2hwuvzprRrz49uAVHK1clzaPSArWmQiiTYBgMeVH2AYrOkYOC5JPe_zSdwialT-4e7_tb">
+    </div>
+    <div class="absolute inset-0 bg-gradient-to-t from-on-background/95 via-on-background/45 to-transparent"></div>
+    <div class="relative z-10 w-full px-margin-mobile md:px-margin-desktop pb-10 md:pb-14 max-w-[1200px] mx-auto">
+        <div class="flex items-center gap-2 bg-tertiary-container/20 border border-tertiary-container/40 rounded-full px-3 py-1 backdrop-blur-md w-max mb-4">
+            <span class="material-symbols-outlined text-tertiary-fixed text-[16px]">star</span>
+            <span class="text-surface font-label-caps text-label-caps text-xs uppercase tracking-wider">4,5 &middot; 2,2 mil avaliações no Google</span>
+        </div>
+        <h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-surface drop-shadow-md max-w-2xl">
+            Gastronomia Italiana Autoral.
+        </h1>
+        <p class="text-surface/90 font-body-md text-body-md mt-4 max-w-lg">
+            A Viela mais charmosa da cidade — uma experiência intimista escondida numa viela do Setor Sul, com menu em três etapas que muda com frequência.
+        </p>
+        <div class="flex flex-wrap gap-3 mt-6">
+            <a href="#menu-container" class="inline-flex items-center justify-center px-8 py-3 bg-primary text-on-primary font-label-caps text-label-caps tracking-widest hover:bg-secondary transition-colors rounded-sm">
+                VER O CARDÁPIO
+            </a>
+            <button onclick="irParaContato()" class="inline-flex items-center justify-center gap-2 px-8 py-3 bg-surface/10 hover:bg-surface/20 border border-surface/40 backdrop-blur-md text-surface rounded-sm font-label-caps text-label-caps tracking-widest transition-colors">
+                <span class="material-symbols-outlined text-[18px]">info</span>
+                MAIS INFORMAÇÕES
+            </button>
+        </div>
+    </div>
+</header>
+
+<main class="max-w-[1200px] mx-auto md:px-margin-desktop pb-[120px] md:pb-section-gap">
+
+    <!-- Divider -->
+    <div class="w-full flex items-center justify-center py-10 md:py-14 opacity-60 px-margin-mobile">
+        <div class="h-px w-16 md:w-24 bg-tertiary"></div>
+        <span class="material-symbols-outlined text-tertiary mx-4" style="font-variation-settings: 'FILL' 1;">diamond</span>
+        <div class="h-px w-16 md:w-24 bg-tertiary"></div>
+    </div>
+
+    <!-- 3 Etapas -->
+    <section class="px-margin-mobile md:px-0 mb-section-gap">
+        <div class="text-center mb-12 md:mb-16">
+            <h2 class="font-headline-md text-headline-md text-primary mb-4">O Nosso Menu em Três Etapas</h2>
+            <p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">Uma jornada de sabores pensada para ser saboreada devagar, do antipasto ao dolce.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter">
+            <a href="#antipasti" class="flex flex-col items-center text-center p-8 border border-tertiary/20 bg-surface-container-low hover:border-tertiary/60 transition-colors duration-500">
+                <span class="material-symbols-outlined text-4xl text-secondary mb-6">tapas</span>
+                <h3 class="font-headline-sm text-headline-sm text-primary mb-3">Antipasti</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">O início. Entradas delicadas para despertar o paladar.</p>
+            </a>
+            <a href="#primi-secondi" class="flex flex-col items-center text-center p-8 border border-tertiary/40 bg-surface shadow-sm hover:border-secondary transition-colors duration-500">
+                <span class="material-symbols-outlined text-4xl text-secondary mb-6">restaurant</span>
+                <h3 class="font-headline-sm text-headline-sm text-primary mb-3">Primi &amp; Secondi</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">O coração. Massas frescas e pratos autorais.</p>
+            </a>
+            <a href="#dolci" class="flex flex-col items-center text-center p-8 border border-tertiary/20 bg-surface-container-low hover:border-tertiary/60 transition-colors duration-500">
+                <span class="material-symbols-outlined text-4xl text-secondary mb-6">cake</span>
+                <h3 class="font-headline-sm text-headline-sm text-primary mb-3">Dolci</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">O desfecho. Sobremesas italianas clássicas.</p>
+            </a>
+            <a href="#drinks" class="flex flex-col items-center text-center p-8 border border-tertiary/20 bg-surface-container-low hover:border-tertiary/60 transition-colors duration-500">
+                <span class="material-symbols-outlined text-4xl text-secondary mb-6">local_bar</span>
+                <h3 class="font-headline-sm text-headline-sm text-primary mb-3">Drinks</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">Coquetéis para acompanhar o clima da viela.</p>
+            </a>
+        </div>
+    </section>
+
+    <!-- Barra de categorias + busca (sticky) -->
+    <div class="sticky top-[var(--header-h)] z-40 glass-surface border-y border-outline-variant/60 px-margin-mobile py-3 shadow-sm mb-stack-lg mb-12">
+        <div class="max-w-4xl mx-auto flex flex-col md:flex-row gap-4 items-center justify-between">
+            <div class="relative w-full md:w-64">
+                <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">search</span>
+                <input id="search-input" class="w-full bg-surface-container-high border-none rounded-full py-2 pl-10 pr-4 text-on-surface focus:ring-2 focus:ring-secondary font-body-md text-body-md placeholder-on-surface-variant text-sm" placeholder="Buscar no cardápio..." type="text">
+            </div>
+            <div id="category-nav" class="flex gap-2 w-full md:w-auto overflow-x-auto pb-1 no-scrollbar">
+                <a class="flex-shrink-0 bg-primary text-on-primary px-4 py-2 rounded-full font-label-caps text-label-caps flex items-center gap-2" href="#antipasti">
+                    <span class="material-symbols-outlined text-[18px]">tapas</span>Antipasti
+                </a>
+                <a class="flex-shrink-0 bg-surface-container-high text-on-surface hover:bg-surface-variant px-4 py-2 rounded-full font-label-caps text-label-caps flex items-center gap-2 transition-colors" href="#primi-secondi">
+                    <span class="material-symbols-outlined text-[18px]">restaurant</span>Primi &amp; Secondi
+                </a>
+                <a class="flex-shrink-0 bg-surface-container-high text-on-surface hover:bg-surface-variant px-4 py-2 rounded-full font-label-caps text-label-caps flex items-center gap-2 transition-colors" href="#dolci">
+                    <span class="material-symbols-outlined text-[18px]">cake</span>Dolci
+                </a>
+                <a class="flex-shrink-0 bg-surface-container-high text-on-surface hover:bg-surface-variant px-4 py-2 rounded-full font-label-caps text-label-caps flex items-center gap-2 transition-colors" href="#drinks">
+                    <span class="material-symbols-outlined text-[18px]">local_bar</span>Drinks
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="px-margin-mobile md:px-0 max-w-4xl mx-auto">
+        <div id="menu-container" class="flex flex-col gap-stack-lg gap-16">
+            <!-- Renderizado dinamicamente por js/main.js a partir de window.PRODUTOS -->
+        </div>
+    </div>
+</main>
+
+<!-- Floating WhatsApp CTA (mobile) -->
+<button onclick="abrirWhatsappGenerico()" aria-label="Fale no WhatsApp" class="md:hidden fixed bottom-[88px] right-6 z-40 bg-[#25D366] text-white w-14 h-14 rounded-full flex items-center justify-center shadow-[0_10px_25px_rgba(37,211,102,0.4)] active:scale-95 transition-transform">
+    <span class="material-symbols-outlined text-2xl">chat</span>
+</button>
+
+<!-- BottomNavBar (Mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 pb-safe bg-surface/95 backdrop-blur-xl border-t border-outline-variant shadow-sm">
+    <button onclick="irParaMenu()" class="flex flex-col items-center justify-center bg-primary text-on-primary rounded-full px-5 py-2 transition-all duration-300 shadow-sm">
+        <span class="material-symbols-outlined text-[22px]">restaurant_menu</span>
+        <span class="font-label-caps text-[10px] mt-1">Menu</span>
+    </button>
+    <button onclick="abrirWhatsappGenerico()" class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-variant/50 rounded-full px-3 py-2 transition-all">
+        <span class="material-symbols-outlined text-[22px]">chat</span>
+        <span class="font-label-caps text-[10px] mt-1">Pedir</span>
+    </button>
+    <button onclick="abrirInstagram()" class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-variant/50 rounded-full px-3 py-2 transition-all">
+        <span class="material-symbols-outlined text-[22px]">photo_camera</span>
+        <span class="font-label-caps text-[10px] mt-1">Instagram</span>
+    </button>
+</nav>
+
+<!-- Footer -->
+<footer id="footer-contato" class="w-full py-12 px-6 flex flex-col items-center gap-6 bg-surface-container-highest mb-[80px] md:mb-0 border-t border-outline-variant">
+    <div class="font-headline-sm text-headline-sm text-primary text-center">Viela Gastronômica</div>
+    <div class="flex flex-col md:flex-row gap-4 items-center text-center">
+        <a class="text-on-surface-variant hover:text-secondary opacity-80 hover:opacity-100 transition-opacity font-label-caps text-label-caps" href="https://wa.me/556235413263" target="_blank" rel="noopener">WhatsApp (62) 3541-3263</a>
+        <a class="text-on-surface-variant hover:text-secondary opacity-80 hover:opacity-100 transition-opacity font-label-caps text-label-caps" href="https://instagram.com/vielagastronomica" target="_blank" rel="noopener">Instagram @vielagastronomica</a>
+        <a class="text-on-surface-variant hover:text-secondary opacity-80 hover:opacity-100 transition-opacity font-label-caps text-label-caps" href="https://www.google.com/maps/search/?api=1&query=R.+136-D%2C+91+-+St.+Sul%2C+Goi%C3%A2nia+-+GO%2C+74093-290" target="_blank" rel="noopener">R. 136-D, 91 - St. Sul, Goiânia - GO, 74093-290</a>
+    </div>
+    <p class="font-body-md text-body-md text-on-surface-variant text-sm text-center opacity-70">© 2026 Viela Gastronômica - Goiânia, GO.</p>
+</footer>
+
+<script>
+    // Realça a categoria clicada na barra de categorias.
+    const categoryLinks = document.querySelectorAll('#category-nav a');
+    categoryLinks.forEach(link => {
+        link.addEventListener('click', (e) => {
+            categoryLinks.forEach(l => {
+                l.classList.remove('bg-primary', 'text-on-primary');
+                l.classList.add('bg-surface-container-high', 'text-on-surface');
+            });
+            e.currentTarget.classList.remove('bg-surface-container-high', 'text-on-surface');
+            e.currentTarget.classList.add('bg-primary', 'text-on-primary');
+        });
+    });
+</script>
+<script src="js/produtos-data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
