@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Viela Gastronômica - Antipasti</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error": "#ba1a1a",
+                        "surface-tint": "#9c413d",
+                        "secondary-container": "#ff996f",
+                        "outline": "#887270",
+                        "inverse-surface": "#30312e",
+                        "background": "#fbf9f4",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-container": "#772f0e",
+                        "secondary-fixed-dim": "#ffb598",
+                        "inverse-on-surface": "#f2f1ec",
+                        "surface-variant": "#e4e2dd",
+                        "on-primary-fixed": "#410004",
+                        "on-surface": "#1b1c19",
+                        "on-tertiary-fixed": "#241a00",
+                        "tertiary": "#735c00",
+                        "on-primary-fixed-variant": "#7e2a27",
+                        "secondary-fixed": "#ffdbce",
+                        "error-container": "#ffdad6",
+                        "primary-fixed-dim": "#ffb3ad",
+                        "tertiary-fixed": "#ffe088",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#ffb3ad",
+                        "tertiary-fixed-dim": "#e9c349",
+                        "on-tertiary-container": "#4e3d00",
+                        "tertiary-container": "#cca72f",
+                        "on-error-container": "#93000a",
+                        "surface-bright": "#fbf9f4",
+                        "on-background": "#1b1c19",
+                        "on-secondary-fixed": "#370e00",
+                        "on-secondary-fixed-variant": "#79310f",
+                        "on-primary-container": "#e27770",
+                        "primary": "#3e0003",
+                        "on-surface-variant": "#554240",
+                        "surface-container": "#f0eee9",
+                        "surface-dim": "#dbdad5",
+                        "surface-container-highest": "#e4e2dd",
+                        "surface-container-low": "#f5f3ee",
+                        "primary-fixed": "#ffdad7",
+                        "on-error": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-container": "#5d1212",
+                        "surface": "#fbf9f4",
+                        "secondary": "#974724",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "on-primary": "#ffffff",
+                        "outline-variant": "#dbc0be",
+                        "surface-container-high": "#eae8e3"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "section-gap": "120px",
+                        "unit": "8px",
+                        "margin-mobile": "20px",
+                        "container-max": "1200px",
+                        "margin-desktop": "64px",
+                        "gutter": "32px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Libre Caslon Text"],
+                        "display-lg": ["Libre Caslon Text"],
+                        "headline-md": ["Libre Caslon Text"],
+                        "body-lg": ["Manrope"],
+                        "body-md": ["Manrope"],
+                        "menu-price": ["Libre Caslon Text"],
+                        "display-lg-mobile": ["Libre Caslon Text"],
+                        "label-caps": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["24px", { "lineHeight": "1.4", "fontWeight": "400" }],
+                        "display-lg": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "menu-price": ["20px", { "lineHeight": "1.0", "fontWeight": "400" }],
+                        "display-lg-mobile": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600" }]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .menu-leader {
+            border-bottom: 1px dotted theme('colors.tertiary');
+            flex-grow: 1;
+            margin: 0 16px 8px 16px;
+            opacity: 0.5;
+        }
+        .texture-bg {
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100' height='100' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md min-h-screen flex flex-col texture-bg">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky bg-background border-b border-outline-variant z-40">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-unit max-w-container-max mx-auto">
+<nav class="hidden md:flex gap-6">
+<a class="font-label-caps text-label-caps text-secondary border-b-2 border-secondary pb-1 cursor-pointer transition-all active:opacity-70" href="#">Antipasti</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-colors duration-300 cursor-pointer transition-all active:opacity-70" href="#">Primi &amp; Secondi</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-colors duration-300 cursor-pointer transition-all active:opacity-70" href="#">Dolci</a>
+</nav>
+<div class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-secondary text-center">
+                Viela Gastronômica
+            </div>
+<div class="hidden md:block font-label-caps text-label-caps text-on-surface-variant">
+                Setor Sul, Goiânia
+            </div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-16 md:py-24 w-full">
+<!-- Hero Section -->
+<section class="mb-section-gap grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-5 md:col-start-2">
+<h1 class="font-headline-md text-headline-md text-primary mb-6">Antipasti</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                    Uma seleção cuidadosa de entradas italianas clássicas, preparadas com ingredientes frescos e artesanais para despertar o paladar antes da refeição principal.
+                </p>
+</div>
+<div class="md:col-span-5 md:col-start-7 mt-8 md:mt-0">
+<div class="relative w-full h-[400px] border border-tertiary p-2 bg-surface-container-lowest">
+<img class="w-full h-full object-cover" data-alt="A beautifully plated rustic Italian appetizer spread on a wooden table. The scene features warm, intimate, candle-lit lighting highlighting the textures of crusty bread, fresh burrata, and vibrant tomatoes. The overall aesthetic is refined rustic minimalism, with deep earthy tones, bright pops of red, and a very subtle linen texture in the background. High-quality food photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDptP_Rafalemgq1aCoHqoeKiuSTKpfnYjJZJzMZKes7DOmpnJV40WQIx3ipqM6QWdG4NkzRBCNuf6qaRWq4KnLO_ZqN6EluRs1V-An8Licbh0eQOtMTZ2XhOxbphsBLuI28ckdkQFnpdKd31frJQSXjuJ38Mg_8cyRVQjMmnK6SOnSfvtxphaerToYXMlNQH4vmnxSHk74pgXprGLErw9PXpZnGA8xWIAqh57a09ONJGl-QcQT_et4"/>
+</div>
+</div>
+</section>
+<!-- Menu List -->
+<section class="max-w-3xl mx-auto space-y-12 mb-section-gap">
+<!-- Item 1 -->
+<article class="flex flex-col">
+<div class="flex items-baseline justify-between mb-2">
+<h2 class="font-headline-sm text-headline-sm text-primary">Arancini di Ragù</h2>
+<div class="menu-leader"></div>
+<span class="font-menu-price text-menu-price text-primary">R$ 48</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">
+                    Bolinhos de risoto crocantes e dourados, recheados com o clássico ragù de carne da casa, finalizados com um toque de parmigiano reggiano envelhecido.
+                </p>
+</article>
+<!-- Divider -->
+<div class="flex items-center justify-center py-4">
+<div class="h-px bg-tertiary w-12 opacity-30"></div>
+<span class="material-symbols-outlined text-tertiary mx-4 opacity-50" style="font-variation-settings: 'FILL' 1; font-size: 16px;">local_florist</span>
+<div class="h-px bg-tertiary w-12 opacity-30"></div>
+</div>
+<!-- Item 2 -->
+<article class="flex flex-col">
+<div class="flex items-baseline justify-between mb-2">
+<h2 class="font-headline-sm text-headline-sm text-primary">Burrata con Pesto</h2>
+<div class="menu-leader"></div>
+<span class="font-menu-price text-menu-price text-primary">R$ 65</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">
+                    Burrata fresca e cremosa acompanhada de pesto de manjericão artesanal, tomates cereja confitados e pão rústico de fermentação natural.
+                </p>
+</article>
+<!-- Divider -->
+<div class="flex items-center justify-center py-4">
+<div class="h-px bg-tertiary w-12 opacity-30"></div>
+<span class="material-symbols-outlined text-tertiary mx-4 opacity-50" style="font-variation-settings: 'FILL' 1; font-size: 16px;">local_florist</span>
+<div class="h-px bg-tertiary w-12 opacity-30"></div>
+</div>
+<!-- Item 3 -->
+<article class="flex flex-col">
+<div class="flex items-baseline justify-between mb-2">
+<h2 class="font-headline-sm text-headline-sm text-primary">Carpaccio di Manzo</h2>
+<div class="menu-leader"></div>
+<span class="font-menu-price text-menu-price text-primary">R$ 54</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">
+                    Lâminas finíssimas de filé mignon, azeite trufado, lascas generosas de grana padano, alcaparras e rúcula selvagem fresca.
+                </p>
+</article>
+<!-- Divider -->
+<div class="flex items-center justify-center py-4">
+<div class="h-px bg-tertiary w-12 opacity-30"></div>
+<span class="material-symbols-outlined text-tertiary mx-4 opacity-50" style="font-variation-settings: 'FILL' 1; font-size: 16px;">local_florist</span>
+<div class="h-px bg-tertiary w-12 opacity-30"></div>
+</div>
+<!-- Item 4 -->
+<article class="flex flex-col">
+<div class="flex items-baseline justify-between mb-2">
+<h2 class="font-headline-sm text-headline-sm text-primary">Bruschetta Classica</h2>
+<div class="menu-leader"></div>
+<span class="font-menu-price text-menu-price text-primary">R$ 38</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">
+                    Pão italiano tostado com alho, coberto com concassé de tomates maduros, manjericão fresco e azeite de oliva extra virgem.
+                </p>
+</article>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-section-gap bg-surface-container-highest border-t border-outline-variant">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-desktop py-12 max-w-container-max mx-auto gap-gutter">
+<div class="font-headline-sm text-headline-sm text-primary mb-4 md:mb-0">
+                Viela Gastronômica
+            </div>
+<nav class="flex gap-6 mb-4 md:mb-0">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-colors transition-opacity hover:opacity-80" href="#">Reservations</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-colors transition-opacity hover:opacity-80" href="#">Contact Us</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-colors transition-opacity hover:opacity-80" href="#">Privacy Policy</a>
+</nav>
+<div class="font-body-md text-body-md text-on-surface-variant text-center md:text-right">
+                © 2024 Viela Gastronômica. Built with Artisanal Passion.
+            </div>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile) -->
+<nav class="fixed bottom-0 w-full z-50 md:hidden bg-surface-container-low border-t border-outline-variant shadow-sm">
+<div class="fixed bottom-0 left-0 w-full flex justify-around items-center p-2">
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">restaurant_menu</span>
+<span class="font-label-caps text-label-caps">Antipasti</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-variant active:scale-95 transition-transform px-4 py-1 rounded-full" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 0;">flatware</span>
+<span class="font-label-caps text-label-caps">Main Courses</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-variant active:scale-95 transition-transform px-4 py-1 rounded-full" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 0;">icecream</span>
+<span class="font-label-caps text-label-caps">Desserts</span>
+</a>
+</div>
+</nav>
+</body></html>

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Viela Gastronômica - Autoral Italian Cuisine</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "error": "#ba1a1a",
+                      "surface-tint": "#9c413d",
+                      "secondary-container": "#ff996f",
+                      "outline": "#887270",
+                      "inverse-surface": "#30312e",
+                      "background": "#fbf9f4",
+                      "on-tertiary": "#ffffff",
+                      "on-secondary-container": "#772f0e",
+                      "secondary-fixed-dim": "#ffb598",
+                      "inverse-on-surface": "#f2f1ec",
+                      "surface-variant": "#e4e2dd",
+                      "on-primary-fixed": "#410004",
+                      "on-surface": "#1b1c19",
+                      "on-tertiary-fixed": "#241a00",
+                      "tertiary": "#735c00",
+                      "on-primary-fixed-variant": "#7e2a27",
+                      "secondary-fixed": "#ffdbce",
+                      "error-container": "#ffdad6",
+                      "primary-fixed-dim": "#ffb3ad",
+                      "tertiary-fixed": "#ffe088",
+                      "on-secondary": "#ffffff",
+                      "inverse-primary": "#ffb3ad",
+                      "tertiary-fixed-dim": "#e9c349",
+                      "on-tertiary-container": "#4e3d00",
+                      "tertiary-container": "#cca72f",
+                      "on-error-container": "#93000a",
+                      "surface-bright": "#fbf9f4",
+                      "on-background": "#1b1c19",
+                      "on-secondary-fixed": "#370e00",
+                      "on-secondary-fixed-variant": "#79310f",
+                      "on-primary-container": "#e27770",
+                      "primary": "#3e0003",
+                      "on-surface-variant": "#554240",
+                      "surface-container": "#f0eee9",
+                      "surface-dim": "#dbdad5",
+                      "surface-container-highest": "#e4e2dd",
+                      "surface-container-low": "#f5f3ee",
+                      "primary-fixed": "#ffdad7",
+                      "on-error": "#ffffff",
+                      "surface-container-lowest": "#ffffff",
+                      "primary-container": "#5d1212",
+                      "surface": "#fbf9f4",
+                      "secondary": "#974724",
+                      "on-tertiary-fixed-variant": "#574500",
+                      "on-primary": "#ffffff",
+                      "outline-variant": "#dbc0be",
+                      "surface-container-high": "#eae8e3"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "section-gap": "120px",
+                      "unit": "8px",
+                      "margin-mobile": "20px",
+                      "container-max": "1200px",
+                      "margin-desktop": "64px",
+                      "gutter": "32px"
+              },
+              "fontFamily": {
+                      "headline-sm": [
+                              "Libre Caslon Text"
+                      ],
+                      "display-lg": [
+                              "Libre Caslon Text"
+                      ],
+                      "headline-md": [
+                              "Libre Caslon Text"
+                      ],
+                      "body-lg": [
+                              "Manrope"
+                      ],
+                      "body-md": [
+                              "Manrope"
+                      ],
+                      "menu-price": [
+                              "Libre Caslon Text"
+                      ],
+                      "display-lg-mobile": [
+                              "Libre Caslon Text"
+                      ],
+                      "label-caps": [
+                              "Manrope"
+                      ]
+              },
+              "fontSize": {
+                      "headline-sm": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "64px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "menu-price": [
+                              "20px",
+                              {
+                                      "lineHeight": "1.0",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg-mobile": [
+                              "40px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "1.0",
+                                      "letterSpacing": "0.1em",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .linen-texture {
+            background-color: theme('colors.surface');
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+      </style>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-secondary selection:text-on-secondary min-h-screen flex flex-col linen-texture">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-40 bg-background dark:bg-background border-b border-outline-variant dark:border-outline">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-unit max-w-container-max mx-auto">
+<nav class="hidden md:flex gap-gutter items-center">
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-300 cursor-pointer active:opacity-70" href="#">Antipasti</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-300 cursor-pointer active:opacity-70" href="#">Primi &amp; Secondi</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-300 cursor-pointer active:opacity-70" href="#">Dolci</a>
+</nav>
+<a class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-secondary dark:text-secondary-fixed tracking-tight hover:opacity-80 transition-opacity" href="#">Viela Gastronômica</a>
+<div class="font-label-caps text-label-caps text-on-surface-variant hidden md:block">
+                Setor Sul, Goiânia
+            </div>
+<button aria-label="Open Menu" class="md:hidden text-secondary">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</header>
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop pt-12 md:pt-24 pb-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-5 flex flex-col gap-8 z-10">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary">
+                        Gastronomia Italiana Autoral.
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                        An intimate culinary experience hidden in a charming alleyway in Setor Sul. We blend traditional Italian heritage with contemporary techniques, served in an unhurried, artisanal atmosphere.
+                    </p>
+<div>
+<a class="inline-flex items-center justify-center px-10 py-4 bg-primary text-on-primary font-label-caps text-label-caps tracking-widest hover:bg-secondary transition-colors duration-300 rounded-sm" href="#menu">
+                            EXPLORE THE MENU
+                        </a>
+</div>
+</div>
+<div class="md:col-span-7 mt-12 md:mt-0 relative h-[614px] min-h-[500px]">
+<div class="absolute inset-0 border border-secondary/30 translate-x-4 translate-y-4"></div>
+<img class="w-full h-full object-cover relative z-10 shadow-sm filter sepia-[0.1]" data-alt="A highly detailed, sophisticated photograph of a charming, narrow Italian-style alleyway (viela) restaurant setting in Goiania. The scene is illuminated by warm, inviting string lights and subtle ambient lighting, reflecting a rustic modern aesthetic. The atmosphere is intimate, artisanal, and sophisticated, featuring rich earthy tones, crema walls, and aged gold accents. High-quality editorial food photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYmoW2QAy-G2uNKlcKy2y5nnc7usNBRS2tj1dmA75x3Jqdz2TozV8uy_ivqigxe7tAPwfI7IPd_oq7jZH0NW91ZdLKLPnK46xQrmAIZrXy-6hr-H0Fr_kEaolV24NMcZDGqsXAlidysPRty0YcS14xCxVw1dH4DYzICx9_5lPl7SGWrUG2hwuvzprRrz49uAVHK1clzaPSArWmQiiTYBgMeVH2AYrOkYOC5JPe_zSdwialT-4e7_tb"/>
+</div>
+</div>
+</section>
+<!-- Divider -->
+<div class="w-full max-w-container-max mx-auto flex items-center justify-center py-12 opacity-60">
+<div class="h-px w-24 bg-tertiary"></div>
+<span class="material-symbols-outlined text-tertiary mx-4" data-icon="diamond" data-weight="fill" style="font-variation-settings: 'FILL' 1;">diamond</span>
+<div class="h-px w-24 bg-tertiary"></div>
+</div>
+<!-- 3 Stages Section -->
+<section class="w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-gap" id="menu">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">O Nosso Menu em 3 Etapas</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">A curated journey through flavors, designed to be savored slowly.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Antipasti Card -->
+<div class="flex flex-col items-center text-center p-8 border border-tertiary/20 bg-surface-container-low hover:border-tertiary/60 transition-colors duration-500">
+<span class="material-symbols-outlined text-4xl text-secondary mb-6" data-icon="tapas">tapas</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Antipasti</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">The beginning. Delicate bites and curated meats to awaken the palate before the main journey.</p>
+<div class="mt-auto pt-6 border-t border-tertiary/20 w-full">
+<span class="font-label-caps text-label-caps text-tertiary tracking-widest">DISCOVER</span>
+</div>
+</div>
+<!-- Primi & Secondi Card -->
+<div class="flex flex-col items-center text-center p-8 border border-tertiary/40 bg-surface shadow-sm hover:border-secondary transition-colors duration-500 relative transform md:-translate-y-4">
+<span class="material-symbols-outlined text-4xl text-secondary mb-6" data-icon="restaurant">restaurant</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Primi &amp; Secondi</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">The heart. Fresh handmade pastas and carefully prepared proteins honoring regional Italian traditions.</p>
+<div class="mt-auto pt-6 border-t border-tertiary/20 w-full">
+<span class="font-label-caps text-label-caps text-secondary tracking-widest">DISCOVER</span>
+</div>
+</div>
+<!-- Dolci Card -->
+<div class="flex flex-col items-center text-center p-8 border border-tertiary/20 bg-surface-container-low hover:border-tertiary/60 transition-colors duration-500">
+<span class="material-symbols-outlined text-4xl text-secondary mb-6" data-icon="cake">cake</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Dolci</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">The linger. Classic Italian desserts reimagined to provide a sweet, memorable conclusion.</p>
+<div class="mt-auto pt-6 border-t border-tertiary/20 w-full">
+<span class="font-label-caps text-label-caps text-tertiary tracking-widest">DISCOVER</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-section-gap bg-surface-container-highest dark:bg-surface-dim border-t border-outline-variant dark:border-outline">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop py-12 max-w-container-max mx-auto gap-gutter">
+<div class="font-headline-sm text-headline-sm text-primary dark:text-primary-fixed-dim">
+                Viela Gastronômica
+            </div>
+<nav class="flex gap-6 flex-wrap justify-center">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-colors hover:opacity-80" href="#">Reservations</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-colors hover:opacity-80" href="#">Contact Us</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-colors hover:opacity-80" href="#">Privacy Policy</a>
+</nav>
+<div class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant text-center md:text-right text-sm">
+                © 2024 Viela Gastronômica. Built with Artisanal Passion.
+            </div>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center p-2 bg-surface-container-low dark:bg-surface-container-highest border-t border-outline-variant dark:border-outline shadow-sm z-50 md:hidden pb-safe">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:bg-surface-variant active:scale-95 transition-transform p-2 rounded-lg" href="#">
+<span class="material-symbols-outlined text-2xl mb-1" data-icon="restaurant_menu">restaurant_menu</span>
+<span class="font-label-caps text-[10px]">Antipasti</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:bg-surface-variant active:scale-95 transition-transform p-2 rounded-lg" href="#">
+<span class="material-symbols-outlined text-2xl mb-1" data-icon="flatware">flatware</span>
+<span class="font-label-caps text-[10px]">Main Courses</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:bg-surface-variant active:scale-95 transition-transform p-2 rounded-lg" href="#">
+<span class="material-symbols-outlined text-2xl mb-1" data-icon="icecream">icecream</span>
+<span class="font-label-caps text-[10px]">Desserts</span>
+</a>
+</nav>
+</body></html>

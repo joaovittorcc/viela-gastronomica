@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Viela Gastronômica</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&amp;family=Manrope:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline-variant": "#dbc0be",
+                        "on-primary": "#ffffff",
+                        "secondary": "#974724",
+                        "inverse-primary": "#ffb3ad",
+                        "tertiary-fixed-dim": "#e9c349",
+                        "surface-tint": "#9c413d",
+                        "secondary-container": "#ff996f",
+                        "background": "#fbf9f4",
+                        "primary-fixed": "#ffdad7",
+                        "surface": "#fbf9f4",
+                        "tertiary-container": "#cca72f",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "surface-container": "#f0eee9",
+                        "primary-fixed-dim": "#ffb3ad",
+                        "tertiary-fixed": "#ffe088",
+                        "on-secondary-fixed-variant": "#79310f",
+                        "surface-dim": "#dbdad5",
+                        "on-secondary-container": "#772f0e",
+                        "on-background": "#1b1c19",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed": "#241a00",
+                        "on-surface": "#1b1c19",
+                        "outline": "#887270",
+                        "on-primary-container": "#e27770",
+                        "on-secondary-fixed": "#370e00",
+                        "secondary-fixed": "#ffdbce",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed-variant": "#7e2a27",
+                        "on-tertiary-container": "#4e3d00",
+                        "tertiary": "#735c00",
+                        "surface-container-high": "#eae8e3",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed": "#410004",
+                        "surface-container-highest": "#e4e2dd",
+                        "primary-container": "#5d1212",
+                        "secondary-fixed-dim": "#ffb598",
+                        "primary": "#3e0003",
+                        "on-tertiary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "inverse-on-surface": "#f2f1ec",
+                        "on-surface-variant": "#554240",
+                        "surface-bright": "#fbf9f4",
+                        "surface-container-low": "#f5f3ee",
+                        "surface-variant": "#e4e2dd",
+                        "inverse-surface": "#30312e",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "section-gap": "120px",
+                        "gutter": "32px",
+                        "margin-mobile": "20px",
+                        "unit": "8px",
+                        "container-max": "1200px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Libre Caslon Text"],
+                        "label-caps": ["Manrope"],
+                        "headline-md": ["Libre Caslon Text"],
+                        "display-lg-mobile": ["Libre Caslon Text"],
+                        "headline-sm": ["Libre Caslon Text"],
+                        "body-lg": ["Manrope"],
+                        "body-md": ["Manrope"],
+                        "menu-price": ["Libre Caslon Text"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "400" }],
+                        "display-lg-mobile": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+                        "headline-sm": ["24px", { "lineHeight": "1.4", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "menu-price": ["20px", { "lineHeight": "1.0", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .texture-overlay {
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100' height='100' filter='url(%23noise)' opacity='0.05'/%3E%3C/svg%3E");
+            pointer-events: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md min-h-screen relative pb-24 selection:bg-surface-tint selection:text-on-primary">
+<!-- Texture Overlay -->
+<div class="fixed inset-0 texture-overlay z-0"></div>
+<!-- TopAppBar -->
+<header class="bg-background dark:bg-background border-b border-secondary/20 flex justify-between items-center px-margin-mobile h-16 z-50 fixed top-0 w-full">
+<button class="text-on-surface-variant hover:opacity-80 transition-opacity duration-300">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="font-headline-sm-mobile text-headline-sm-mobile font-display-lg-mobile text-display-lg-mobile text-primary dark:text-primary-fixed">Viela Gastronômica</h1>
+<button class="text-on-surface-variant hover:opacity-80 transition-opacity duration-300">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</header>
+<!-- Main Content -->
+<main class="relative z-10 pt-16">
+<!-- Hero Section -->
+<section class="relative h-[618px] w-full flex items-end px-margin-mobile pb-12">
+<div class="absolute inset-0 z-0">
+<img alt="Viela Gastronômica Alleyway" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaC_cKUA5T5uOi0aQ0_GX-olLBRuXyn33apY-e2HAtqjZsatie2euduxCrbyU27CDIVDdxc3AOGQvGfXYhdZypTLpzdz9yqDyFRNwMbqcUrhHlWFHuwD1F_EPMMz3Ag5h-GHhBDeKVH_6Xbgn6sowkeqpHiylsAf7X7JUtpqIuBzgeApq9U4_undOW9TOsN7rAM7O0-j7mbgWXiFwJ6ep0eWMc5DViU1dWRG4eapRHn4DqfMbsiOPo"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-transparent"></div>
+</div>
+<div class="relative z-10 w-full max-w-lg">
+<p class="font-label-caps text-label-caps text-secondary tracking-widest uppercase mb-4">A Taste of Italy</p>
+<h2 class="font-display-lg-mobile text-display-lg-mobile text-primary mb-6">Authentic Italian dining nestled in a historic alleyway.</h2>
+<button class="bg-surface-tint text-on-primary px-8 py-3 rounded font-label-caps text-label-caps uppercase tracking-wider hover:bg-primary transition-colors border-none">
+                    Book a Table
+                </button>
+</div>
+</section>
+<!-- Intro Text -->
+<section class="px-margin-mobile py-section-gap">
+<div class="max-w-lg mx-auto text-center space-y-6">
+<span class="material-symbols-outlined text-tertiary-container text-4xl" data-icon="restaurant">restaurant</span>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                    Experience the unhurried pace of fine dining. Our artisanal approach combines traditional Italian heritage with contemporary culinary techniques, served in an intimate, curated space.
+                </p>
+</div>
+</section>
+<!-- Menu Highlights (Bento-style) -->
+<section class="px-margin-mobile pb-section-gap space-y-4">
+<div class="flex items-center gap-4 mb-8">
+<h3 class="font-headline-md text-headline-md text-primary">Our Menu</h3>
+<div class="h-px bg-outline-variant flex-grow"></div>
+</div>
+<div class="grid grid-cols-1 gap-4">
+<!-- Card 1: Antipasti -->
+<div class="relative h-64 border border-outline-variant rounded overflow-hidden group">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Close up of a beautifully plated Italian antipasto with cured meats, olives, and crusty artisanal bread on a rustic wooden board, soft warm lighting." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAftxXSRuljqNyk-ar1aKlE5TT9T0DmA6aj_6j8fvCANUPvjtMCmFRMDjEbkarbaAgBS_S_M2Px1_Z-SQD13aaYIAxnW0OTmOa0ZEj5iOVciwSB1runSzs6suX78Cu7j_q_HG2v3tTbeCE8tblBcV_bY0OHYt_cTw5RdOmwai2qIal6X9EhSYx0WfviQyPxE9YpxDFe33rNrXDwqLHkLUkUomrp1j-SDL4hEg1jFImY3qcpE8mUgrAI')"></div>
+<div class="absolute inset-0 bg-black/40 group-hover:bg-black/50 transition-colors"></div>
+<div class="absolute inset-0 p-6 flex flex-col justify-end">
+<h4 class="font-headline-sm text-headline-sm text-on-primary mb-2">Antipasti</h4>
+<p class="font-body-md text-body-md text-on-primary/80">Begin your journey.</p>
+</div>
+</div>
+<!-- Card 2: Primi & Secondi -->
+<div class="relative h-80 border border-outline-variant rounded overflow-hidden group">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A steaming plate of handmade pasta twirled perfectly, rich tomato ragu, garnished with fresh basil leaves, resting on a white ceramic plate against a dark wooden table, cinematic lighting." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAIgMQj0H5nEWYAE-oXdenXe7u70AdFoAt-W19seD8a-ZdRAT6-NHLXDWGvVEDObDytIvT-Bno--DoWYFAptKLQ1zuTrpRMi4X9mLy1fUhzXXSem_3lEV9EST1UuvgJbD_1QF9b4YhN4a_iEb6FgcibmV96bKQnbs5XDsNgbyIHUwxVWZ9OQ8CcmffeeszGzKahyOTTVkxoNjIQyKyuGca9jl39VaftOblQcjnfILwHXSgdw99vU1Ap')"></div>
+<div class="absolute inset-0 bg-black/40 group-hover:bg-black/50 transition-colors"></div>
+<div class="absolute inset-0 p-6 flex flex-col justify-end">
+<h4 class="font-headline-sm text-headline-sm text-on-primary mb-2">Primi &amp; Secondi</h4>
+<p class="font-body-md text-body-md text-on-primary/80">The heart of the meal.</p>
+</div>
+</div>
+<!-- Card 3: Dolci -->
+<div class="relative h-64 border border-outline-variant rounded overflow-hidden group">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Elegant slice of classic tiramisu dusted heavily with cocoa powder, served on a minimalist white plate beside an espresso shot, soft ambient restaurant lighting." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAhKALZ5i-KvN-_6UWZ_pej2f-tbNJ88x1sOaDoazFxQuA7bM66dVzLhw4A8bx2iTJmHLXcCx7BhLHygr1cLZEeehHNejx_rb72WOYkTOd2XTO-IhfBgvbq1YWEKHDAdebqycy7JvueBsrkeQE_0gIulb_Llfe2WNd_JOYKgrgPkhT5lgE7Dxt0Qez37FJ8BR8UOu4dWncvy59xCYIJl0T542H50_Dfb69TovgCrZw01ShKY-WRRE0k')"></div>
+<div class="absolute inset-0 bg-black/40 group-hover:bg-black/50 transition-colors"></div>
+<div class="absolute inset-0 p-6 flex flex-col justify-end">
+<h4 class="font-headline-sm text-headline-sm text-on-primary mb-2">Dolci</h4>
+<p class="font-body-md text-body-md text-on-primary/80">A sweet conclusion.</p>
+</div>
+</div>
+</div>
+<div class="pt-8 text-center">
+<button class="border border-secondary text-on-surface px-8 py-3 rounded font-label-caps text-label-caps uppercase tracking-wider hover:bg-surface-container transition-colors">
+                    View Full Menu
+                </button>
+</div>
+</section>
+<!-- Divider Accent -->
+<div class="flex items-center justify-center py-12 px-margin-mobile">
+<div class="w-16 h-px bg-tertiary-container"></div>
+<span class="material-symbols-outlined text-tertiary-container mx-4 text-sm" data-icon="diamond">diamond</span>
+<div class="w-16 h-px bg-tertiary-container"></div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 bg-surface border-t border-secondary/10 shadow-lg rounded-t-full md:hidden">
+<button class="flex flex-col items-center justify-center bg-primary text-on-primary rounded-full px-4 py-1 transition-transform scale-95 active:scale-90">
+<span class="material-symbols-outlined mb-1" data-icon="restaurant_menu">restaurant_menu</span>
+<span class="font-label-caps text-label-caps">Menu</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-transform scale-95 active:scale-90">
+<span class="material-symbols-outlined mb-1" data-icon="event">event</span>
+<span class="font-label-caps text-label-caps">Reservations</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-transform scale-95 active:scale-90">
+<span class="material-symbols-outlined mb-1" data-icon="location_on">location_on</span>
+<span class="font-label-caps text-label-caps">Location</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-transform scale-95 active:scale-90">
+<span class="material-symbols-outlined mb-1" data-icon="chat">chat</span>
+<span class="font-label-caps text-label-caps">Contact</span>
+</button>
+</nav>
+<!-- Floating WhatsApp Button -->
+<a aria-label="Contact us on WhatsApp" class="fixed bottom-24 right-4 z-40 bg-[#25D366] text-white p-4 rounded-full shadow-xl hover:scale-105 transition-transform flex items-center justify-center md:hidden" href="#">
+<span class="material-symbols-outlined" data-icon="forum">forum</span>
+</a>
+</body></html>

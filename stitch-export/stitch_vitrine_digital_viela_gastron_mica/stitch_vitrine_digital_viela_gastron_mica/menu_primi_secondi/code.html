@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Primi &amp; Secondi - Viela Gastronômica</title>
+<!-- Google Fonts: Libre Caslon Text & Manrope -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration (Design System Tokens) -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error": "#ba1a1a",
+                        "surface-tint": "#9c413d",
+                        "secondary-container": "#ff996f",
+                        "outline": "#887270",
+                        "inverse-surface": "#30312e",
+                        "background": "#fbf9f4",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-container": "#772f0e",
+                        "secondary-fixed-dim": "#ffb598",
+                        "inverse-on-surface": "#f2f1ec",
+                        "surface-variant": "#e4e2dd",
+                        "on-primary-fixed": "#410004",
+                        "on-surface": "#1b1c19",
+                        "on-tertiary-fixed": "#241a00",
+                        "tertiary": "#735c00",
+                        "on-primary-fixed-variant": "#7e2a27",
+                        "secondary-fixed": "#ffdbce",
+                        "error-container": "#ffdad6",
+                        "primary-fixed-dim": "#ffb3ad",
+                        "tertiary-fixed": "#ffe088",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#ffb3ad",
+                        "tertiary-fixed-dim": "#e9c349",
+                        "on-tertiary-container": "#4e3d00",
+                        "tertiary-container": "#cca72f",
+                        "on-error-container": "#93000a",
+                        "surface-bright": "#fbf9f4",
+                        "on-background": "#1b1c19",
+                        "on-secondary-fixed": "#370e00",
+                        "on-secondary-fixed-variant": "#79310f",
+                        "on-primary-container": "#e27770",
+                        "primary": "#3e0003",
+                        "on-surface-variant": "#554240",
+                        "surface-container": "#f0eee9",
+                        "surface-dim": "#dbdad5",
+                        "surface-container-highest": "#e4e2dd",
+                        "surface-container-low": "#f5f3ee",
+                        "primary-fixed": "#ffdad7",
+                        "on-error": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-container": "#5d1212",
+                        "surface": "#fbf9f4",
+                        "secondary": "#974724",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "on-primary": "#ffffff",
+                        "outline-variant": "#dbc0be",
+                        "surface-container-high": "#eae8e3"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "section-gap": "120px",
+                        "unit": "8px",
+                        "margin-mobile": "20px",
+                        "container-max": "1200px",
+                        "margin-desktop": "64px",
+                        "gutter": "32px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Libre Caslon Text"],
+                        "display-lg": ["Libre Caslon Text"],
+                        "headline-md": ["Libre Caslon Text"],
+                        "body-lg": ["Manrope"],
+                        "body-md": ["Manrope"],
+                        "menu-price": ["Libre Caslon Text"],
+                        "display-lg-mobile": ["Libre Caslon Text"],
+                        "label-caps": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["24px", { "lineHeight": "1.4", "fontWeight": "400" }],
+                        "display-lg": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "menu-price": ["20px", { "lineHeight": "1.0", "fontWeight": "400" }],
+                        "display-lg-mobile": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased pb-24 md:pb-0">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-40 bg-background dark:bg-background border-b border-outline-variant dark:border-outline flat no shadows">
+<div class="flex justify-between items-center px-margin-desktop py-unit max-w-container-max mx-auto md:flex hidden">
+<!-- Brand -->
+<div class="font-display-lg text-headline-sm text-secondary dark:text-secondary-fixed cursor-pointer">
+                Viela Gastronômica
+            </div>
+<!-- Navigation Links -->
+<nav class="flex space-x-8 items-center">
+<a class="font-label-caps text-label-caps cursor-pointer transition-all active:opacity-70 text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-300" href="#">
+                    Antipasti
+                </a>
+<a class="font-label-caps text-label-caps cursor-pointer transition-all active:opacity-70 text-secondary dark:text-secondary-fixed border-b-2 border-secondary dark:border-secondary-fixed pb-1 hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-300" href="#">
+                    Primi &amp; Secondi
+                </a>
+<a class="font-label-caps text-label-caps cursor-pointer transition-all active:opacity-70 text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-300" href="#">
+                    Dolci
+                </a>
+</nav>
+<!-- Trailing Action -->
+<div class="font-label-caps text-label-caps text-on-surface-variant">
+                Setor Sul, Goiânia
+            </div>
+</div>
+<!-- Mobile Top Nav Bar (Simplified, relies on BottomNav for primary routing) -->
+<div class="md:hidden flex justify-center items-center py-4 px-margin-mobile">
+<div class="font-display-lg-mobile text-display-lg-mobile text-secondary dark:text-secondary-fixed text-center">
+                Viela Gastronômica
+            </div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="max-w-container-max mx-auto w-full pt-16 md:pt-24 pb-section-gap">
+<!-- Hero Section: Gallery Grid implementation -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-margin-mobile md:px-margin-desktop mb-section-gap">
+<div class="md:col-span-5 md:col-start-2 flex flex-col justify-center order-2 md:order-1 mt-8 md:mt-0">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-6">Primi &amp; Secondi</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                    Our main courses are a testament to artisanal passion. Handmade pastas rolled fresh daily and authorial dishes that marry traditional Italian heritage with refined, contemporary techniques.
+                </p>
+</div>
+<div class="md:col-span-5 md:col-start-8 order-1 md:order-2">
+<div class="aspect-[4/5] w-full overflow-hidden border border-outline relative bg-surface-container-low">
+<img class="object-cover w-full h-full" data-alt="A stunning, overhead shot of a perfectly plated rustic Italian main course, a rich earthy mushroom risotto, set on a dark textured ceramic plate. Illuminated by soft, moody, dramatic lighting evocative of a high-end, intimate restaurant. The background features subtle hints of aged wood and a pristine white linen napkin. The aesthetic is sophisticated, artisanal, and embodies a refined rustic minimalism." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTLW9rL5VA2dwG5kAaC5t1oSHInf1ZM9GID5_-KZihl2MYD0HWUJrk1iyTN5NlSxyaQhem1jXEkfeSuoD5H_y4jqv0GiPXMR05sBjQn0gkwzeOBnoG_YiZEPSX9q5-SnHbN2rHBTxDT38HCaO0UXmVgZI94_WuKWLVFLNyRqbNPkrKJ907PIxL_zVfL2ridtGJGfm11hBRq-iqXMFcaE0Y5N_R74PLa4Lz44HNixw_pwcnQ02SioSF"/>
+</div>
+</div>
+</section>
+<!-- Divider -->
+<div class="flex justify-center items-center my-16 px-margin-mobile opacity-60">
+<div class="h-px bg-secondary w-24"></div>
+<span class="material-symbols-outlined mx-4 text-secondary text-sm">local_florist</span>
+<div class="h-px bg-secondary w-24"></div>
+</div>
+<!-- Menu List Section -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-margin-mobile md:px-margin-desktop">
+<!-- Side Image (Gallery Grid offset) -->
+<div class="hidden md:block md:col-span-4 h-full relative">
+<div class="sticky top-32 w-full aspect-square overflow-hidden border border-outline bg-surface-container-low">
+<img class="object-cover w-full h-full grayscale-[20%]" data-alt="A close-up, highly textured photograph showing the artisanal process of hand-rolling fresh pasta on a dusted wooden board. Hands dusted with flour are gently shaping the dough. The lighting is natural and directional, highlighting the textures of the wood and the dough. The color palette revolves around warm earthy tones, creamy whites, and deep shadows, reinforcing a sophisticated culinary heritage." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDz7V4JNrJPZhvvABKZ6pJ-Plcs7poS7-nPYDycAUet1jtBjVK6guiRra484SkAtPhg4S-pN09GISiB9IRmaI0BMQ7cTpjmMPUYB4CDuPZVy0a0-0hlJkOlg-Y43tVsq9kC5uLm7hPvSLYiprqZKyu1BuA5FavxXdsHfFQyZnYcwxUbDdLMR8K1hFZUQ8ZVLt-RANFB9EkrxZiLiFUb1K0pgzrqxbkQ08rel5Ci2LE4PBI6lGl1h4ot"/>
+</div>
+</div>
+<!-- Menu Items Column -->
+<div class="md:col-span-7 md:col-start-6 flex flex-col gap-12">
+<!-- Menu Item 1 -->
+<article class="flex flex-col group">
+<div class="flex justify-between items-baseline mb-3 w-full">
+<h3 class="font-headline-md text-headline-md text-on-background whitespace-nowrap">Risotto ai Funghi</h3>
+<div class="flex-grow border-b-2 border-dotted border-outline-variant mx-4 relative top-[-6px] opacity-50"></div>
+<span class="font-menu-price text-menu-price text-secondary whitespace-nowrap">R$ 98</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-[90%]">
+                        Arborio rice slowly cooked in a rich, earthy broth, featuring a seasonal medley of wild mushrooms, finished with truffle oil and aged Parmigiano-Reggiano.
+                    </p>
+</article>
+<!-- Menu Item 2 -->
+<article class="flex flex-col group">
+<div class="flex justify-between items-baseline mb-3 w-full">
+<h3 class="font-headline-md text-headline-md text-on-background whitespace-nowrap">Lasagna de Cordeiro</h3>
+<div class="flex-grow border-b-2 border-dotted border-outline-variant mx-4 relative top-[-6px] opacity-50"></div>
+<span class="font-menu-price text-menu-price text-secondary whitespace-nowrap">R$ 115</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-[90%]">
+                        Layers of delicate, handmade pasta sheets interlaced with a slow-braised lamb ragù, creamy béchamel, and hints of fresh mint, baked to a golden crust.
+                    </p>
+</article>
+<!-- Menu Item 3 -->
+<article class="flex flex-col group">
+<div class="flex justify-between items-baseline mb-3 w-full">
+<h3 class="font-headline-md text-headline-md text-on-background whitespace-nowrap">Filé com Crosta de Ervas</h3>
+<div class="flex-grow border-b-2 border-dotted border-outline-variant mx-4 relative top-[-6px] opacity-50"></div>
+<span class="font-menu-price text-menu-price text-secondary whitespace-nowrap">R$ 142</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-[90%]">
+                        Prime tenderloin encrusted with fresh artisanal herbs and coarse sea salt, served medium rare alongside a robust Amarone wine reduction and rustic potato gratin.
+                    </p>
+</article>
+<!-- Menu Item 4 -->
+<article class="flex flex-col group">
+<div class="flex justify-between items-baseline mb-3 w-full">
+<h3 class="font-headline-md text-headline-md text-on-background whitespace-nowrap">Tagliatelle al Tartufo</h3>
+<div class="flex-grow border-b-2 border-dotted border-outline-variant mx-4 relative top-[-6px] opacity-50"></div>
+<span class="font-menu-price text-menu-price text-secondary whitespace-nowrap">R$ 110</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-[90%]">
+                        Long, flat ribbons of fresh egg pasta tossed in a velvety cream sauce, infused with shaved black truffles and a touch of roasted garlic.
+                    </p>
+</article>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-section-gap border-t border-outline-variant dark:border-outline flat no shadows bg-surface-container-highest dark:bg-surface-dim">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-desktop py-12 max-w-container-max mx-auto gap-gutter">
+<div class="font-headline-sm text-headline-sm text-primary dark:text-primary-fixed-dim">
+                Viela Gastronômica
+            </div>
+<nav class="flex space-x-6">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-colors transition-opacity hover:opacity-80" href="#">
+                    Reservations
+                </a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-colors transition-opacity hover:opacity-80" href="#">
+                    Contact Us
+                </a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-colors transition-opacity hover:opacity-80" href="#">
+                    Privacy Policy
+                </a>
+</nav>
+<div class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant text-center md:text-right">
+                © 2024 Viela Gastronômica. Built with Artisanal Passion.
+            </div>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile) -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center p-2 z-50 md:hidden border-t border-outline-variant dark:border-outline shadow-sm bg-surface-container-low dark:bg-surface-container-highest">
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:bg-surface-variant active:scale-95 transition-transform w-20 py-2 rounded-xl group">
+<span class="material-symbols-outlined mb-1 group-hover:text-secondary" data-icon="restaurant_menu">restaurant_menu</span>
+<span class="font-label-caps text-label-caps group-hover:text-secondary">Antipasti</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-secondary-container dark:bg-secondary text-on-secondary-container dark:text-on-secondary rounded-full px-4 py-1 active:scale-95 transition-transform w-24 group">
+<span class="material-symbols-outlined mb-1" data-icon="flatware">flatware</span>
+<span class="font-label-caps text-label-caps text-center leading-tight">Main Courses</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:bg-surface-variant active:scale-95 transition-transform w-20 py-2 rounded-xl group">
+<span class="material-symbols-outlined mb-1 group-hover:text-secondary" data-icon="icecream">icecream</span>
+<span class="font-label-caps text-label-caps group-hover:text-secondary">Desserts</span>
+</button>
+</nav>
+</body></html>

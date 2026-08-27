@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Viela Gastronômica - Dolci</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline-variant": "#dbc0be",
+                        "on-primary": "#ffffff",
+                        "secondary": "#974724",
+                        "inverse-primary": "#ffb3ad",
+                        "tertiary-fixed-dim": "#e9c349",
+                        "surface-tint": "#9c413d",
+                        "secondary-container": "#ff996f",
+                        "background": "#fbf9f4",
+                        "primary-fixed": "#ffdad7",
+                        "surface": "#fbf9f4",
+                        "tertiary-container": "#cca72f",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "surface-container": "#f0eee9",
+                        "primary-fixed-dim": "#ffb3ad",
+                        "tertiary-fixed": "#ffe088",
+                        "on-secondary-fixed-variant": "#79310f",
+                        "surface-dim": "#dbdad5",
+                        "on-secondary-container": "#772f0e",
+                        "on-background": "#1b1c19",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed": "#241a00",
+                        "on-surface": "#1b1c19",
+                        "outline": "#887270",
+                        "on-primary-container": "#e27770",
+                        "on-secondary-fixed": "#370e00",
+                        "secondary-fixed": "#ffdbce",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed-variant": "#7e2a27",
+                        "on-tertiary-container": "#4e3d00",
+                        "tertiary": "#735c00",
+                        "surface-container-high": "#eae8e3",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed": "#410004",
+                        "surface-container-highest": "#e4e2dd",
+                        "primary-container": "#5d1212",
+                        "secondary-fixed-dim": "#ffb598",
+                        "primary": "#3e0003",
+                        "on-tertiary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "inverse-on-surface": "#f2f1ec",
+                        "on-surface-variant": "#554240",
+                        "surface-bright": "#fbf9f4",
+                        "surface-container-low": "#f5f3ee",
+                        "surface-variant": "#e4e2dd",
+                        "inverse-surface": "#30312e",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "section-gap": "120px",
+                        "gutter": "32px",
+                        "margin-mobile": "20px",
+                        "unit": "8px",
+                        "container-max": "1200px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Libre Caslon Text"],
+                        "label-caps": ["Manrope"],
+                        "headline-md": ["Libre Caslon Text"],
+                        "display-lg-mobile": ["Libre Caslon Text"],
+                        "headline-sm": ["Libre Caslon Text"],
+                        "body-lg": ["Manrope"],
+                        "body-md": ["Manrope"],
+                        "menu-price": ["Libre Caslon Text"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "400" }],
+                        "display-lg-mobile": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+                        "headline-sm": ["24px", { "lineHeight": "1.4", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "menu-price": ["20px", { "lineHeight": "1.0", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .texture-overlay {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
+            pointer-events: none;
+        }
+        .text-crema { color: #fbf9f4; }
+        .bg-crema { background-color: #fbf9f4; }
+        .text-aged-gold { color: #cca72f; }
+        .bg-aged-gold { background-color: #cca72f; }
+        .border-aged-gold { border-color: #cca72f; }
+        .text-amarone { color: #3e0003; }
+        .bg-amarone { background-color: #3e0003; }
+        .text-charcoal { color: #1b1c19; }
+        .bg-charcoal { background-color: #1b1c19; }
+        .border-charcoal { border-color: #1b1c19; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md antialiased overflow-x-hidden pt-16 pb-24 md:hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full bg-background dark:bg-background border-b border-secondary/20 flex justify-between items-center px-margin-mobile h-16 z-50">
+<button class="text-on-surface-variant hover:opacity-80 transition-opacity duration-300">
+<span class="material-symbols-outlined text-[24px]">menu</span>
+</button>
+<h1 class="font-display-lg-mobile text-display-lg-mobile text-primary dark:text-primary-fixed tracking-tight font-bold">Viela Gastronômica</h1>
+<button class="text-on-surface-variant hover:opacity-80 transition-opacity duration-300">
+<span class="material-symbols-outlined text-[24px]">shopping_bag</span>
+</button>
+</header>
+<!-- Navigation Drawer (Hidden by default, structure provided) -->
+<div class="fixed inset-0 z-[60] hidden pointer-events-none" id="nav-drawer">
+<div class="absolute inset-0 bg-inverse-surface/60 backdrop-blur-md transition-opacity opacity-0" id="drawer-backdrop"></div>
+<aside class="absolute top-0 left-0 h-full w-4/5 max-w-sm bg-surface-container-low dark:bg-surface-container-lowest border-r border-outline-variant shadow-2xl flex flex-col p-8 gap-6 transform -translate-x-full transition-transform duration-300 pointer-events-auto" id="drawer-content">
+<h2 class="font-display-lg-mobile text-display-lg-mobile text-primary">Viela Gastronômica</h2>
+<nav class="flex flex-col gap-4">
+<a class="flex items-center gap-4 py-3 text-on-surface-variant hover:bg-primary-fixed/10 transition-all font-headline-sm-mobile text-headline-sm-mobile rounded-lg" href="#">
+<span class="material-symbols-outlined">chef_hat</span> The Kitchen
+                </a>
+<a class="flex items-center gap-4 py-3 text-primary font-bold bg-primary-fixed/30 hover:bg-primary-fixed/10 transition-all font-headline-sm-mobile text-headline-sm-mobile rounded-lg px-2" href="#">
+<span class="material-symbols-outlined">restaurant_menu</span> Menu
+                </a>
+<a class="flex items-center gap-4 py-3 text-on-surface-variant hover:bg-primary-fixed/10 transition-all font-headline-sm-mobile text-headline-sm-mobile rounded-lg" href="#">
+<span class="material-symbols-outlined">wine_bar</span> Wine List
+                </a>
+<a class="flex items-center gap-4 py-3 text-on-surface-variant hover:bg-primary-fixed/10 transition-all font-headline-sm-mobile text-headline-sm-mobile rounded-lg" href="#">
+<span class="material-symbols-outlined">celebration</span> Special Events
+                </a>
+<a class="flex items-center gap-4 py-3 text-on-surface-variant hover:bg-primary-fixed/10 transition-all font-headline-sm-mobile text-headline-sm-mobile rounded-lg" href="#">
+<span class="material-symbols-outlined">history</span> Our Story
+                </a>
+<a class="flex items-center gap-4 py-3 text-on-surface-variant hover:bg-primary-fixed/10 transition-all font-headline-sm-mobile text-headline-sm-mobile rounded-lg" href="#">
+<span class="material-symbols-outlined">door_back</span> Private Dining
+                </a>
+</nav>
+</aside>
+</div>
+<!-- Main Content -->
+<main class="relative z-10 w-full px-margin-mobile pt-8">
+<!-- Section Header -->
+<div class="mb-12 text-center">
+<h2 class="font-display-lg-mobile text-display-lg-mobile text-primary mb-4">Dolci</h2>
+<div class="flex items-center justify-center gap-4 mb-4">
+<div class="h-px bg-aged-gold w-12"></div>
+<div class="w-2 h-2 rotate-45 bg-aged-gold"></div>
+<div class="h-px bg-aged-gold w-12"></div>
+</div>
+<p class="font-body-md text-on-surface-variant max-w-sm mx-auto">Conclude your journey with our artisanal Italian desserts, crafted to linger in memory.</p>
+</div>
+<!-- Dessert Items (Single Column for Mobile) -->
+<div class="flex flex-col gap-10 pb-20">
+<!-- Item 1: Tiramisu Classico -->
+<article class="flex flex-col border border-aged-gold bg-surface-container-lowest relative group">
+<div class="absolute inset-0 texture-overlay"></div>
+<div class="h-64 w-full relative overflow-hidden">
+<img class="object-cover w-full h-full" data-alt="A close-up, high-quality photograph of a classic Italian Tiramisu served in an elegant, shallow ceramic dish. The dessert features distinct layers of espresso-soaked ladyfingers and rich mascarpone cream, generously dusted with fine, dark cocoa powder. The lighting is moody and warm, resembling a candle-lit fine dining environment, casting soft shadows that highlight the artisanal texture of the cocoa and cream. The background is slightly blurred, showing hints of a rustic, refined dining table with muted earthy tones and subtle metallic accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxj1nNfKozGpx2bPjm0iXiT0_0zMiNIz07ZJxhnrWUDChpdBQttXZ-zrIIVIJIBcYXdrIsU1qTeUj9DVsAqh3fSSKeR8YhYk8w6K15izgn4GFjGjQuQR5dsLhPQkHymYM7BK96YzqID2Yj4SG3oPDaxjoz5cX5Z5dzou58AmJ7yudyEB0SewMEl24U6LiA-qPxMMmZVYFreotIp0yuNDHQo2-c8Qx_QTGlr9gYPVpAlJjHxkrlQvLL"/>
+</div>
+<div class="p-6 relative z-10">
+<div class="flex justify-between items-end mb-2">
+<h3 class="font-headline-sm-mobile text-headline-sm-mobile text-primary">Tiramisu Classico</h3>
+<span class="font-menu-price text-menu-price text-primary">€12</span>
+</div>
+<div class="border-b border-dotted border-aged-gold mb-3 w-full opacity-50"></div>
+<p class="font-body-md text-on-surface-variant">Espresso-soaked savoiardi, mascarpone crema, dusted with dark Valrhona cocoa.</p>
+</div>
+</article>
+<!-- Item 2: Panna Cotta -->
+<article class="flex flex-col border border-aged-gold bg-surface-container-lowest relative group">
+<div class="absolute inset-0 texture-overlay"></div>
+<div class="h-64 w-full relative overflow-hidden">
+<img class="object-cover w-full h-full" data-alt="An elegant, top-down view of a perfectly set vanilla bean Panna Cotta on a textured, artisanal plate. The creamy white dessert is topped with a vibrant, glossy mixed berry compote, slightly dripping down the sides. Fresh mint leaves and a single edible gold leaf provide a luxurious garnish. The lighting is soft and directed, emphasizing the smooth texture of the cream and the rich, saturated reds and purples of the berries against the warm, neutral background of a rustic-modern table setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5RHWnipjSCCj4jOladImpNnj9o4GkkgEMb2EssvLjpK5lxTGcuJQ_nkcjbnX5FSy3QN75gvBWh4CQPzd4SCYZNdBnNktW3Mptl6kHYSUgRe22HpvwbmQD_vNH9fBuQwnCbFYyL2fKbA95MObphd-J-wxpr8woqje52yqDKkard4eprja23XTfGgk7Uj7RADqOWOKyfUjTiB1msv93qqF3_HAV_icHT8Z3eL6hIhGTVXozgFjW2pZe"/>
+</div>
+<div class="p-6 relative z-10">
+<div class="flex justify-between items-end mb-2">
+<h3 class="font-headline-sm-mobile text-headline-sm-mobile text-primary">Panna Cotta</h3>
+<span class="font-menu-price text-menu-price text-primary">€10</span>
+</div>
+<div class="border-b border-dotted border-aged-gold mb-3 w-full opacity-50"></div>
+<p class="font-body-md text-on-surface-variant">Vanilla bean infused cream, wild berry compote, delicate sugar tuile.</p>
+</div>
+</article>
+<!-- Item 3: Cannoli Siciliani -->
+<article class="flex flex-col border border-aged-gold bg-surface-container-lowest relative group">
+<div class="absolute inset-0 texture-overlay"></div>
+<div class="h-64 w-full relative overflow-hidden">
+<img class="object-cover w-full h-full" data-alt="Two freshly made Cannoli Siciliani arranged elegantly on a dark, slate serving board. The pastry shells are blistered and crisp, filled to the brim with creamy, sweet ricotta. The ends are studded with crushed vibrant green pistachios and small dark chocolate chips. The lighting is warm and directional, typical of a high-end, intimate restaurant setting, highlighting the contrast between the rough, golden-brown shell and the smooth, bright filling. Subtle linen textures are visible in the blurred background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAP6yqxD-KrMcvlCYarQY975WpwQ2QlKWgW4r1fP-Av5w7O8WKtF37mAQ8mFA6SgEmVppAmnlPE6qXEGUcINxpNDTrUx_sel45lcpIMP0WsnFBaFf-7mtOQjvVmvj2xEcTMo1cW1KKK-d4CBkTWDcm-c1AeqWHiTQ3bvEy9C_Nnmw4ycNsiN9nxOV8HWZq6tlaCCM76LdkPuHleQPsKuLW9JoXvmDbfv-qgE0S61AxTFzEalXiBcqpW"/>
+</div>
+<div class="p-6 relative z-10">
+<div class="flex justify-between items-end mb-2">
+<h3 class="font-headline-sm-mobile text-headline-sm-mobile text-primary">Cannoli Siciliani</h3>
+<span class="font-menu-price text-menu-price text-primary">€11</span>
+</div>
+<div class="border-b border-dotted border-aged-gold mb-3 w-full opacity-50"></div>
+<p class="font-body-md text-on-surface-variant">Crisp pastry shells filled with sweetened sheep's milk ricotta, crushed pistachios, and chocolate drops.</p>
+</div>
+</article>
+</div>
+</main>
+<!-- Floating WhatsApp Button -->
+<a class="fixed bottom-24 right-4 z-40 bg-[#25D366] text-white p-4 rounded-full shadow-lg hover:scale-105 transition-transform flex items-center justify-center" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
+</a>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 bg-surface dark:bg-surface-container shadow-lg">
+<a class="flex flex-col items-center justify-center bg-primary text-on-primary rounded-full px-4 py-1 font-label-caps text-label-caps scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined mb-1">restaurant_menu</span>
+            Menu
+        </a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary font-label-caps text-label-caps scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined mb-1">event</span>
+            Reservations
+        </a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary font-label-caps text-label-caps scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined mb-1">location_on</span>
+            Location
+        </a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary font-label-caps text-label-caps scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined mb-1">chat</span>
+            Contact
+        </a>
+</nav>
+<!-- Script for basic drawer interaction -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const menuBtn = document.querySelector('header button');
+            const drawer = document.getElementById('nav-drawer');
+            const drawerBackdrop = document.getElementById('drawer-backdrop');
+            const drawerContent = document.getElementById('drawer-content');
+
+            function toggleDrawer() {
+                if (drawer.classList.contains('hidden')) {
+                    drawer.classList.remove('hidden');
+                    // Small delay to allow display:block to apply before animating opacity/transform
+                    setTimeout(() => {
+                        drawer.classList.remove('pointer-events-none');
+                        drawerBackdrop.classList.remove('opacity-0');
+                        drawerContent.classList.remove('-translate-x-full');
+                    }, 10);
+                } else {
+                    drawerBackdrop.classList.add('opacity-0');
+                    drawerContent.classList.add('-translate-x-full');
+                    drawer.classList.add('pointer-events-none');
+                    setTimeout(() => {
+                        drawer.classList.add('hidden');
+                    }, 300);
+                }
+            }
+
+            menuBtn.addEventListener('click', toggleDrawer);
+            drawerBackdrop.addEventListener('click', toggleDrawer);
+        });
+    </script>
+</body></html>
